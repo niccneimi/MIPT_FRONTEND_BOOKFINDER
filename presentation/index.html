@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookFinder - Книжный поисковик</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">BookFinder</div>
+            <ul class="nav-menu">
+                <li><a href="#problem">Проблема</a></li>
+                <li><a href="#solution">Решение</a></li>
+                <li><a href="#scenarios">Сценарии</a></li>
+                <li><a href="#design">Дизайн</a></li>
+                <li><a href="#api">API</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">BookFinder</h1>
+            <p class="hero-subtitle">Умный поисковик книг</p>
+            <p class="hero-description">
+                BookFinder — это платформа для поиска книг по названию, автору или ISBN. 
+                Находите книги, изучайте детальную информацию, сохраняйте в персональный список для чтения. 
+                Удобный поиск и сортировка результатов.
+            </p>
+            <a href="#problem" class="btn-primary">Узнать больше</a>
+        </div>
+    </section>
+
+    <section id="problem" class="section">
+        <div class="container">
+            <h2 class="section-title">Проблема</h2>
+            <div class="problem-intro">
+                <p class="problem-intro-text">
+                    Люди часто ищут книги, но существующие каталоги либо слишком перегружены информацией, либо неудобны для поиска. 
+                    Трудно найти книгу, если помнишь только часть названия или автора. Нет удобного способа сохранять найденные книги 
+                    для дальнейшего чтения. Нужна простая и эффективная платформа для поиска и управления списком книг.
+                </p>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">🔍</div>
+                    <h3>Неудобный поиск</h3>
+                    <p>Существующие каталоги не позволяют эффективно искать книги по части названия, автору или ISBN. Результаты поиска нерелевантны</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">📚</div>
+                    <h3>Нет централизованного каталога</h3>
+                    <p>Информация о книгах разбросана по разным сайтам. Нет единого места, где можно найти все необходимые данные о книге</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">💾</div>
+                    <h3>Сложно сохранять книги</h3>
+                    <p>Нет удобного способа сохранять найденные книги для дальнейшего чтения. Приходится записывать вручную или использовать закладки</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">📊</div>
+                    <h3>Отсутствие сортировки</h3>
+                    <p>Невозможно отсортировать результаты поиска по релевантности, дате публикации или другим критериям</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solution" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Наше решение</h2>
+            <div class="solution-content">
+                <div class="solution-text">
+                    <h3>BookFinder — платформа для поиска книг</h3>
+                    <p>
+                        BookFinder — это платформа для поиска книг с удобным интерфейсом. 
+                        Пользователи могут искать книги по названию, автору или ISBN. Результаты отображаются в виде карточек 
+                        с обложками, названиями и авторами. Можно загружать больше результатов через пагинацию.
+                    </p>
+                    <p>
+                        Детальная страница каждой книги содержит полную информацию: обложка, описание, количество страниц, издатель, категории. 
+                        Результаты можно сортировать по релевантности или дате публикации. 
+                        Пользователи могут создавать аккаунт и сохранять книги в персональный список для чтения, который доступен после авторизации.
+                    </p>
+                    <p class="solution-example">
+                        <strong>Пример:</strong> Пользователь регистрируется на платформе, ищет "Гарри Поттер" в поиске. 
+                        Получает список книг с обложками и авторами. Кликает на книгу и видит детальную информацию. 
+                        Добавляет книгу в список для чтения. Список сохраняется в аккаунте и доступен при следующем входе.
+                    </p>
+                </div>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <span class="feature-number">01</span>
+                        <div>
+                            <h4>Умный поиск</h4>
+                            <p>Поиск книг по названию, автору или ISBN. Релевантные результаты с возможностью загрузки дополнительных через пагинацию</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-number">02</span>
+                        <div>
+                            <h4>Детальная информация</h4>
+                            <p>Страница каждой книги с полной информацией: обложка, описание, количество страниц, издатель, категории, рейтинг</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-number">03</span>
+                        <div>
+                            <h4>Сортировка результатов</h4>
+                            <p>Сортировка найденных книг по релевантности, дате публикации или другим критериям для удобного поиска</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-number">04</span>
+                        <div>
+                            <h4>Список для чтения</h4>
+                            <p>Персональный список книг в аккаунте пользователя. Добавляйте книги и управляйте списком, который сохраняется в вашем профиле</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Бизнес-ценность</h2>
+            <div class="relevance-content">
+                <div class="relevance-text">
+                    <p>
+                        <strong>Для пользователей:</strong> Удобный и быстрый поиск книг по различным критериям. 
+                        Централизованный каталог с полной информацией о книгах. Персональный список для чтения в аккаунте. 
+                        Удобная сортировка и фильтрация результатов.
+                    </p>
+                    <p>
+                        <strong>Для платформы:</strong> Возможность монетизации через партнерские программы с книжными магазинами 
+                        (ссылки на покупку книг). Премиум-функции для расширенного поиска и управления списками. 
+                        Сбор аналитики о популярных книгах и поисковых запросах.
+                    </p>
+                </div>
+            </div>
+            <h2 class="section-title" style="margin-top: 4rem;">Преимущества BookFinder</h2>
+            <div class="comparison">
+                <div class="comparison-item">
+                    <div class="comparison-badge bad">Обычные каталоги</div>
+                    <ul>
+                        <li>Неудобный поиск</li>
+                        <li>Нет возможности сохранять книги</li>
+                        <li>Ограниченная информация о книгах</li>
+                        <li>Нет сортировки результатов</li>
+                    </ul>
+                </div>
+                <div class="comparison-item">
+                    <div class="comparison-badge good">BookFinder</div>
+                    <ul>
+                        <li>Умный поиск по названию, автору, ISBN</li>
+                        <li>Персональный список для чтения</li>
+                        <li>Детальная информация о каждой книге</li>
+                        <li>Сортировка по релевантности и дате</li>
+                        <li>Пагинация результатов</li>
+                        <li>Персональный аккаунт для сохранения списка</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="scenarios" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Пользовательские сценарии</h2>
+            <div class="scenarios-grid">
+                <div class="scenario-card">
+                    <div class="scenario-number">1</div>
+                    <h3>Поиск книги</h3>
+                    <ol>
+                        <li>Пользователь вводит название, автора или ISBN в поисковую строку</li>
+                        <li>Система отображает результаты поиска в виде карточек</li>
+                        <li>Пользователь видит обложки, названия и авторов книг</li>
+                        <li>Может загрузить больше результатов через пагинацию</li>
+                        <li>Сортирует результаты по релевантности или дате публикации</li>
+                    </ol>
+                </div>
+                <div class="scenario-card">
+                    <div class="scenario-number">2</div>
+                    <h3>Просмотр детальной информации</h3>
+                    <ol>
+                        <li>Пользователь кликает на карточку книги из результатов поиска</li>
+                        <li>Открывается страница с детальной информацией о книге</li>
+                        <li>Видит обложку, описание, количество страниц, издателя</li>
+                        <li>Изучает категории и другую информацию</li>
+                        <li>Может добавить книгу в список для чтения</li>
+                    </ol>
+                </div>
+                <div class="scenario-card">
+                    <div class="scenario-number">3</div>
+                    <h3>Управление списком для чтения</h3>
+                    <ol>
+                        <li>Пользователь авторизуется на платформе</li>
+                        <li>Добавляет книгу в список для чтения</li>
+                        <li>Список сохраняется в аккаунте пользователя</li>
+                        <li>Просматривает свой список для чтения</li>
+                        <li>Удаляет книги из списка при необходимости</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="design" class="section">
+        <div class="container">
+            <h2 class="section-title">Дизайн интерфейса</h2>
+            <p class="section-subtitle">Схематичные макеты основных страниц</p>
+            
+            <div class="design-showcase">
+                <div class="design-item">
+                    <h3>Главная страница / Поиск</h3>
+                    <div class="mockup">
+                        <div class="mockup-header">
+                            <div class="logo">BookFinder</div>
+                            <div class="user-menu">👤 Иван Петров</div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="search-section">
+                                <input type="text" placeholder="Поиск по названию, автору или ISBN..." class="search-input" />
+                                <button class="btn-primary">Найти</button>
+                            </div>
+                            <div class="sort-filters">
+                                <select>
+                                    <option>Сортировка: по релевантности</option>
+                                    <option>По дате публикации</option>
+                                    <option>По названию</option>
+                                </select>
+                            </div>
+                            <div class="books-grid">
+                                <div class="book-card">
+                                    <div class="book-cover">📖</div>
+                                    <h4>Гарри Поттер и философский камень</h4>
+                                    <p>Дж. К. Роулинг</p>
+                                    <button class="btn-add">+ В список</button>
+                                </div>
+                                <div class="book-card">
+                                    <div class="book-cover">📖</div>
+                                    <h4>Властелин колец</h4>
+                                    <p>Дж. Р. Р. Толкин</p>
+                                    <button class="btn-add">+ В список</button>
+                                </div>
+                            </div>
+                            <div class="pagination">
+                                <button>← Назад</button>
+                                <span>Страница 1 из 10</span>
+                                <button>Вперед →</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="design-item">
+                    <h3>Страница книги</h3>
+                    <div class="mockup">
+                        <div class="mockup-header">
+                            <div class="back-btn">← Назад</div>
+                            <div class="page-title">Детали книги</div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="book-detail">
+                                <div class="book-detail-header">
+                                    <div class="book-cover-large">📖</div>
+                                    <div class="book-info">
+                                        <h2>Гарри Поттер и философский камень</h2>
+                                        <p class="book-author">Дж. К. Роулинг</p>
+                                        <div class="book-meta">
+                                            <p>📄 Страниц: 320</p>
+                                            <p>🏢 Издатель: Росмэн</p>
+                                            <p>📅 Год: 1997</p>
+                                            <p>🏷️ Категории: Фэнтези, Детская литература</p>
+                                        </div>
+                                        <button class="btn-primary">+ Добавить в список для чтения</button>
+                                    </div>
+                                </div>
+                                <div class="book-description">
+                                    <h4>Описание:</h4>
+                                    <p>Одиннадцатилетний мальчик-сирота Гарри Поттер живет у своих тетушки и дядюшки и даже не подозревает, 
+                                    что он на самом деле волшебник. Но однажды приходит письмо, которое меняет его жизнь навсегда...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="design-item">
+                    <h3>Список для чтения</h3>
+                    <div class="mockup">
+                        <div class="mockup-header">
+                            <div class="page-title">Мой список для чтения</div>
+                            <div class="book-count">3 книги</div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="reading-list">
+                                <div class="book-item">
+                                    <div class="book-cover-small">📖</div>
+                                    <div class="book-item-info">
+                                        <h4>Гарри Поттер и философский камень</h4>
+                                        <p>Дж. К. Роулинг</p>
+                                    </div>
+                                    <button class="btn-remove">✕</button>
+                                </div>
+                                <div class="book-item">
+                                    <div class="book-cover-small">📖</div>
+                                    <div class="book-item-info">
+                                        <h4>Властелин колец</h4>
+                                        <p>Дж. Р. Р. Толкин</p>
+                                    </div>
+                                    <button class="btn-remove">✕</button>
+                                </div>
+                                <div class="book-item">
+                                    <div class="book-cover-small">📖</div>
+                                    <div class="book-item-info">
+                                        <h4>1984</h4>
+                                        <p>Джордж Оруэлл</p>
+                                    </div>
+                                    <button class="btn-remove">✕</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="api" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">REST API</h2>
+            <p class="section-subtitle">Описание основных эндпоинтов для взаимодействия с бэкендом</p>
+            
+            <div class="api-section">
+                <h3 class="api-section-title">Поиск книг</h3>
+                <div class="api-endpoint">
+                    <div class="api-method">
+                        <span class="method get">GET</span>
+                        <code class="api-url">/api/books/search</code>
+                    </div>
+                    <p class="api-description">Поиск книг по названию, автору или ISBN</p>
+                    <pre class="api-code"><code>Query params: ?q=гарри поттер&page=1&limit=20&sort=relevance
+
+Response:
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Гарри Поттер и философский камень",
+      "author": "Дж. К. Роулинг",
+      "isbn": "978-5-353-00511-4",
+      "cover": "https://example.com/cover.jpg",
+      "published_year": 1997,
+      "pages": 320,
+      "publisher": "Росмэн",
+      "categories": ["Фэнтези", "Детская литература"]
+    }
+  ],
+  "total": 150,
+  "page": 1,
+  "limit": 20
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="api-section">
+                <h3 class="api-section-title">Детальная информация о книге</h3>
+                <div class="api-endpoint">
+                    <div class="api-method">
+                        <span class="method get">GET</span>
+                        <code class="api-url">/api/books/:id</code>
+                    </div>
+                    <p class="api-description">Получить детальную информацию о книге</p>
+                    <pre class="api-code"><code>Response:
+{
+  "id": "1",
+  "title": "Гарри Поттер и философский камень",
+  "author": "Дж. К. Роулинг",
+  "isbn": "978-5-353-00511-4",
+  "cover": "https://example.com/cover.jpg",
+  "description": "Одиннадцатилетний мальчик-сирота...",
+  "published_year": 1997,
+  "pages": 320,
+  "publisher": "Росмэн",
+  "categories": ["Фэнтези", "Детская литература"],
+  "rating": 4.8,
+  "language": "ru"
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="api-section">
+                <h3 class="api-section-title">Поиск по ISBN</h3>
+                <div class="api-endpoint">
+                    <div class="api-method">
+                        <span class="method get">GET</span>
+                        <code class="api-url">/api/books/isbn/:isbn</code>
+                    </div>
+                    <p class="api-description">Найти книгу по ISBN</p>
+                    <pre class="api-code"><code>Response:
+{
+  "id": "1",
+  "title": "Гарри Поттер и философский камень",
+  "author": "Дж. К. Роулинг",
+  "isbn": "978-5-353-00511-4",
+  ...
+}</code></pre>
+                </div>
+            </div>
+
+            <div class="api-section">
+                <h3 class="api-section-title">Аутентификация</h3>
+                <div class="api-endpoint">
+                    <div class="api-method">
+                        <span class="method post">POST</span>
+                        <code class="api-url">/api/auth/register</code>
+                    </div>
+                    <p class="api-description">Регистрация нового пользователя</p>
+                    <pre class="api-code"><code>Request:
+{
+  "email": "user@example.com",
+  "password": "password123",
+  "name": "Иван Петров"
+}
+
+Response:
+{
+  "token": "jwt_token_here",
+  "user": {
+    "id": 1,
+    "email": "user@example.com",
+    "name": "Иван Петров"
+  }
+}</code></pre>
+                </div>
+                <div class="api-endpoint">
+                    <div class="api-method">
+                        <span class="method post">POST</span>
+                        <code class="api-url">/api/auth/login</code>
+                    </div>
+                    <p class="api-description">Вход в аккаунт</p>
+                </div>
+            </div>
+
+            <div class="api-section">
+                <h3 class="api-section-title">Список для чтения</h3>
+                <div class="api-endpoint">
+                    <div class="api-method">
+                        <span class="method get">GET</span>
+                        <code class="api-url">/api/users/:id/reading-list</code>
+                    </div>
+                    <p class="api-description">Получить список для чтения пользователя</p>
+                    <pre class="api-code"><code>Response:
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Гарри Поттер и философский камень",
+      "author": "Дж. К. Роулинг",
+      "added_at": "2024-01-15T10:30:00Z"
+    }
+  ]
+}</code></pre>
+                </div>
+                <div class="api-endpoint">
+                    <div class="api-method">
+                        <span class="method post">POST</span>
+                        <code class="api-url">/api/users/:id/reading-list</code>
+                    </div>
+                    <p class="api-description">Добавить книгу в список для чтения</p>
+                    <pre class="api-code"><code>Request:
+{
+  "book_id": "1"
+}
+
+Response:
+{
+  "success": true,
+  "message": "Книга добавлена в список для чтения"
+}</code></pre>
+                </div>
+                <div class="api-endpoint">
+                    <div class="api-method">
+                        <span class="method delete">DELETE</span>
+                        <code class="api-url">/api/users/:id/reading-list/:book_id</code>
+                    </div>
+                    <p class="api-description">Удалить книгу из списка для чтения</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>BookFinder — Книжный поисковик</p>
+            <p class="footer-contact">contact@example.com</p>
+        </div>
+    </footer>
+</body>
+</html>
+
