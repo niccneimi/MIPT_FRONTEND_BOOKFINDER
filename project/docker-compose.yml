@@ -32,8 +32,8 @@ services:
       context: .
       dockerfile: Dockerfile
       target: frontend
-    expose:
-      - "80"
+    ports:
+      - "8080:80"
     depends_on:
       - backend
     restart: unless-stopped
