@@ -1,15 +1,14 @@
 services:
   tuna:
     image: yuccastream/tuna:latest
-    command: http frontend:80 --subdomain=bookfinder
+    command: http 8080 --subdomain=bookfinder
     restart: always
+    network_mode: "host"
     environment:
       - TUNA_TOKEN=${TUNA_TOKEN}
     depends_on:
       - backend
       - frontend
-    networks:
-      - default
 
   backend:
     build:
