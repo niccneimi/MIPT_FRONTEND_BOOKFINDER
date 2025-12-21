@@ -1,0 +1,156 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: calc(100vh - 80px);
+}
+
+.backButton {
+  margin-bottom: 2rem;
+  padding: 0.5rem 1rem;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #10b981;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.backButton:hover {
+  background: #e5e7eb;
+}
+
+.content {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.cover {
+  flex-shrink: 0;
+  width: 200px;
+  aspect-ratio: 2/3;
+  background: #f3f4f6;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.coverPlaceholder {
+  font-size: 6rem;
+  color: #9ca3af;
+}
+
+.info {
+  flex: 1;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: #1f2937;
+}
+
+.author {
+  font-size: 1.25rem;
+  color: #6b7280;
+  margin: 0 0 1.5rem 0;
+}
+
+.meta {
+  margin: 1.5rem 0;
+}
+
+.meta p {
+  margin: 0.5rem 0;
+  color: #6b7280;
+}
+
+.meta strong {
+  color: #1f2937;
+}
+
+.addButton {
+  margin-top: 1.5rem;
+  padding: 0.875rem 2rem;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.addButton:hover:not(:disabled) {
+  background: #059669;
+}
+
+.addButton:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.description {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.description h2 {
+  font-size: 1.5rem;
+  margin: 0 0 1rem 0;
+  color: #1f2937;
+}
+
+.description p {
+  color: #6b7280;
+  line-height: 1.8;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 3rem;
+  color: #6b7280;
+}
+
+.error {
+  color: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .cover {
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto;
+  }
+}
+
+
+
