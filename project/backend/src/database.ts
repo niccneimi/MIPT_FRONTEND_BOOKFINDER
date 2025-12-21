@@ -7,11 +7,10 @@ import { mkdirSync } from 'fs';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const dataDir = path.join(__dirname, '../data');
+const dataDir = process.env.DATA_DIR || path.join(__dirname, '../data');
 try {
   mkdirSync(dataDir, { recursive: true });
 } catch (error: any) {
-  console.error('Ошибка создания директории для базы данных:', error.message);
 }
 
 const dbPath = path.join(dataDir, 'books.db');
