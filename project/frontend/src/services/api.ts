@@ -1,11 +1,17 @@
 import { Book, BookSearchResponse, SemanticSearchResponse, AuthResponse, ReadingListItem } from '../types';
 
 const getApiUrl = () => {
+  if (typeof import.meta !== 'undefined' && import.meta.env?.VITE_API_URL) {
+    return import.meta.env.VITE_API_URL;
+  }
   if (typeof process !== 'undefined' && process.env?.VITE_API_URL) {
     return process.env.VITE_API_URL;
   }
   if (typeof window !== 'undefined' && (window as any).__VITE_API_URL__) {
     return (window as any).__VITE_API_URL__;
+  }
+  if (typeof window !== 'undefined' && window.location.hostname !== 'localhost') {
+    return '/api';
   }
   return 'http://localhost:5000/api';
 };
